@@ -1,52 +1,170 @@
 <!doctype html>
-<html lang="sv">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Integritetspolicy – Ackord</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 640px;
-      margin: 0 auto;
-      padding: 48px 24px;
-      line-height: 1.6;
-    }
-    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
-    h2 { font-size: 1.25rem; margin-top: 2rem; }
-    .date { opacity: 0.65; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
-  </style>
-</head>
-<body>
-  <h1>Integritetspolicy</h1>
-  <p class="date">Gäller från 30 december 2026</p>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy – Ackord</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f5f5f7;
+        --card: #ffffff;
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+        --accent: #b5521b;
+        --border: rgba(0, 0, 0, 0.08);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #000000;
+          --card: #1c1c1e;
+          --text: #f5f5f7;
+          --muted: #98989d;
+          --accent: #e0824d;
+          --border: rgba(255, 255, 255, 0.12);
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 40px 20px 64px;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+        font-size: 14px;
+      }
+      .brand {
+        font-weight: 600;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 32px;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+      .date {
+        margin: 8px 0 28px;
+        color: var(--muted);
+        font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 18px 20px;
+      }
+      .card p {
+        margin: 0 0 12px;
+      }
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 48px 0 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div id="en" class="top">
+        <span class="brand">Ackord</span>
+        <a href="#sv">Svenska</a>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective January 1, 2027</p>
 
-  <h2>Appen Ackord</h2>
-  <p>
-    Ackord samlar inte in någon information om dig. Appen har inga konton, ingen
-    reklam och ingen spårning, och den skickar ingenting över internet.
-  </p>
-  <p>
-    Några få saker sparas på din egen telefon för att appen ska minnas dem: dina
-    favoritackord, vilket ackord du tittade på senast och dina inställningar
-    (färgtema, vänsterhänt läge och språk). Väljer du en annan app-ikon håller
-    telefonen själv reda på det valet. Uppgifterna lämnar aldrig telefonen och
-    försvinner när du tar bort appen.
-  </p>
-  <p>
-    Appen ber inte om några behörigheter, till exempel kamera, mikrofon, plats,
-    kontakter eller notiser.
-  </p>
+      <h2>The Ackord app</h2>
+      <div class="card">
+        <p>
+          Ackord does not collect any information about you. The app has no accounts, no ads, and no tracking, and it
+          sends nothing over the internet.
+        </p>
+        <p>
+          A few things are saved on your own phone so the app remembers them: your favorite chords, the last chord you
+          viewed, and your settings (color theme, left-handed mode, and language). If you choose a different app icon,
+          the phone keeps track of that choice itself. This data never leaves your phone and is removed when you delete
+          the app.
+        </p>
+        <p>
+          The app does not ask for any permissions, such as camera, microphone, location, contacts, or notifications.
+        </p>
+      </div>
 
-  <h2>Kontakt</h2>
-  <p>
-    Har du frågor om integritetspolicyn kan du höra av dig till
-    <a href="mailto:ackordapp@protonmail.com">ackordapp@protonmail.com</a>.
-  </p>
+      <h2>Contact</h2>
+      <div class="card">
+        <p>
+          If you have any questions about this privacy policy, email
+          <a href="mailto:ackordapp@protonmail.com">ackordapp@protonmail.com</a>.
+        </p>
+      </div>
 
-  <h2>Ändringar</h2>
-  <p>Om policyn ändras publiceras den nya versionen på den här sidan med nytt datum.</p>
-</body>
+      <h2>Changes</h2>
+      <div class="card">
+        <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+      </div>
+
+      <hr />
+
+      <div id="sv" lang="sv">
+        <div class="top">
+          <span class="brand">Ackord</span>
+          <a href="#en">English</a>
+        </div>
+        <h1>Integritetspolicy</h1>
+        <p class="date">Gäller från 1 januari 2027</p>
+
+        <h2>Appen Ackord</h2>
+        <div class="card">
+          <p>
+            Appen samlar inte in någon information om dig. Den har inga konton, ingen reklam och ingen spårning, och den
+            skickar ingenting över internet.
+          </p>
+          <p>
+            Några få saker sparas på din egen telefon för att appen ska minnas dem: dina favoritackord, vilket ackord du
+            tittade på senast och dina inställningar, det vill säga färgtema, vänsterhänt läge och språk. Väljer du en
+            annan app-ikon håller telefonen själv reda på det valet. Uppgifterna lämnar aldrig telefonen och försvinner
+            när du tar bort appen.
+          </p>
+          <p>Appen ber inte om några behörigheter, till exempel kamera, mikrofon, plats, kontakter eller notiser.</p>
+        </div>
+
+        <h2>Kontakt</h2>
+        <div class="card">
+          <p>
+            Har du frågor om integritetspolicyn kan du höra av dig till
+            <a href="mailto:ackordapp@protonmail.com">ackordapp@protonmail.com</a>.
+          </p>
+        </div>
+
+        <h2>Ändringar</h2>
+        <div class="card">
+          <p>Om policyn ändras publiceras den nya versionen på den här sidan med nytt datum.</p>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>
-
